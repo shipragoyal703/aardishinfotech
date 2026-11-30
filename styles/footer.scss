@@ -36,6 +36,7 @@ footer.footer {
         font-family: "Inter", sans-serif;
         &:hover{
               color: #7948f3;
+                  transition: 1s all ease;
         }
       }
     }
@@ -58,6 +59,7 @@ footer.footer {
       margin-bottom: 20px;
       &:hover{
             color: #7948f3;
+                transition: 1s all ease;
       }
     }
 

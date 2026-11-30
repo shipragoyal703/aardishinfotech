@@ -26,6 +26,7 @@
 
   overflow: hidden;
   cursor: pointer;
+  border: unset;
 
   transition: color 0.3s ease, border-color 0.3s ease;
 
@@ -53,7 +54,7 @@
     background: linear-gradient(100deg, #d58aff, #7138f5);
     transform: skewX(-6deg);
     transition: left 0.65s ease;
-    z-index: 1;
+    z-index: -1;
   }
 
   &:hover::before {

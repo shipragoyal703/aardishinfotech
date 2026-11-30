@@ -18,7 +18,7 @@ export default function ImageText() {
             <div className="col-lg-6 col-md-12">
               <div className="left-img">
                 <Image
-                  src="/about-us.png"
+                  src="/about-us-img.png"
                   width={500}
                   height={500}
                   alt="Picture of the author"

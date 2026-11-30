@@ -37,6 +37,7 @@
 }
 .header nav ul li a:hover {
   opacity: 0.7;
+  transition: 1s all ease; 
 }
 .header nav ul li.demo-button a {
   background: linear-gradient(45deg, #6335F0, #DF9FFF);

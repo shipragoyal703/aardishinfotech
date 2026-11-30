@@ -179,16 +179,20 @@ export default function ContactPage() {
             </div>
 
             <div className="floating-icon email-icon">
+               <Link href="mailto:info@aardishinfotech.in">
               <svg viewBox="0 0 24 24">
                 <rect x="3" y="5" width="18" height="14" rx="2" />
                 <path d="m4 7 8 6 8-6" />
               </svg>
+              </Link>
             </div>
 
             <div className="floating-icon phone-icon">
+              <Link href="tel:+918054071080">
               <svg viewBox="0 0 24 24">
                 <path d="M6.5 3.5 9 3l2 5-2.5 1.8a14 14 0 0 0 5.2 5.2l1.8-2.5 5 2 .5 2.5c.2 1-.6 2-1.6 2C12.5 19 5 11.5 5 4.6c0-1 .5-1.9 1.5-1.1Z" />
               </svg>
+              </Link>
             </div>
 
             <div className="floating-icon location-icon">
