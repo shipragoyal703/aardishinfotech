@@ -4322,6 +4322,7 @@ section.case-study-content-section {
 
 .case-study-toc a:hover {
   color: #7657ff;
+transition: 1s all ease;
 }
 
 .case-study-toc a.active {
@@ -4589,4 +4590,47 @@ span.subheading::before {
     100% {
         background-position: 0% 50%;
     }
+}
+.floating-icon:hover {
+        box-shadow: 0 0 30px rgba(133, 53, 255, .8), 0 0 60px rgba(103, 36, 255, .35);
+}
+
+.connect-card:hover {
+    box-shadow: 0 0 30px rgba(133, 53, 255, .8), 0 0 60px rgba(103, 36, 255, .35);
+}
+
+.load-more-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 45px;
+}
+
+.load-more-btn {
+  background: #171717;
+  color: #ffffff;
+  border: 1px solid #171717;
+  padding: 14px 38px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: transparent;
+    color: #171717;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.load-more-error {
+  text-align: center;
+  color: #dc3545;
+  margin-top: 20px;
 }

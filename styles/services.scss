@@ -214,6 +214,7 @@ h4.title-txt strong {
     width: 50%;
     margin-top: 0;
     padding-top: 0;
+    height: 600px;
      @media(max-width:767px){
         margin-top: 40px;
          width: 100%;
@@ -233,6 +234,7 @@ h4.title-txt strong {
   display: flex;
   width: 100%;
   transition: transform 0.5s ease-in-out;
+  height: 100%;
 }
 
 .slide {
