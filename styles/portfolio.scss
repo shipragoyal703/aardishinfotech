@@ -196,7 +196,7 @@ section.portfolio-sec {
     /* shrink others */
     &:hover {
       .expand-item:not(:hover) {
-        flex: 0.5;
+        flex: 0.1;
 
         @media (max-width: 767px) {
           flex: unset;
