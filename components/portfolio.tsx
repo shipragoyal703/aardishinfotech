@@ -38,30 +38,31 @@ export const WORK_TABS: WorkTab[] = [
     id: "Featured",
     label: "Featured",
     items: [
-      { image: "/feature3.png", portfolio: "https://margaretspeaks.com/" },
+      { image: "/portfolio/Margaret Speaks Website Portfolio Showcase.webp", 
+        portfolio: "https://margaretspeaks.com/" },
       {
-        image: "/feature1.png",
+        image: "/portfolio/Providence Finance Hub Portfolio Showcase.png",
         portfolio: "https://providencefinancehub.com.au/",
       },
-      { image: "/feature2.png", portfolio: "https://sipped.shop/" },
+      { image: "/portfolio/SIPPED. Tropical Cocktail Website Showcase.webp", portfolio: "https://sipped.shop/" },
     ],
   },
   {
     id: "Design",
     label: "UI/UX Design",
     items: [
-      { image: "/design1.png", portfolio: "https://abbott22.com/" },
-      { image: "/design2.png", portfolio: "https://wetatiacademy.org/" },
-      { image: "/design3.png", portfolio: "https://www.home-stretch.com/" },
+      { image: "/portfolio/Abbott Print Website Showcase.webp", portfolio: "https://abbott22.com/" },
+      { image: "/portfolio/WETATi Academy Portfolio Showcase.webp", portfolio: "https://wetatiacademy.org/" },
+      { image: "/portfolio/Home Stretch Website Portfolio Mockup.webp", portfolio: "https://www.home-stretch.com/" },
     ],
   },
   {
     id: "Development",
     label: "Web Development",
     items: [
-      { image: "/custom1.png", portfolio: "#" },
-      { image: "/custom2.png", portfolio: "https://flintgroup.au/" },
-      { image: "/custom3.png", portfolio: "https://www.eventogy.com/" },
+      { image: "/portfolio/Eventogy Enterprise Event Platform Showcase.webp", portfolio: "https://www.eventogy.com/" },
+      { image: "/portfolio/Flint Mortgage Website Showcase.webp", portfolio: "https://flintgroup.au/" },
+      { image: "/portfolio/Search Studio SEO Portfolio Showcase.webp", portfolio: "https://searchstudio.co.th/" },
     ],
   },
 ];
